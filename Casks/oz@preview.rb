@@ -1,9 +1,9 @@
 cask "oz@preview" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2026.11.18.08.17.preview_01"
-  sha256 arm:   "071156ec19df83f2ae69458d0578999af5717083868337c32cac7b5ba7c7eabe",
-         intel: "a6358b1aeb2f787e829d49803a74eff87f78e44aaa6d3eb9054ecb4219b9abd9"
+  version "0.2026.12.02.08.21.preview_02"
+  sha256 arm:   "f35787892bd866c71b7b10996437c5046d02ec5e3beba9b38fb4ee943cdb95fa",
+         intel: "3bd0ff98896594a945b950510fb57fcf8ba35067fe46e0b2fad5bad08cd1477b"
 
   url "https://app.warp.dev/download/cli?channel=preview&os=macos&package=tar&arch=#{arch}&version=v#{version}"
   name "Oz (Preview)"
