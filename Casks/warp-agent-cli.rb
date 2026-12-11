@@ -2,11 +2,11 @@ cask "warp-agent-cli" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "0.2026.11.18.08.17.stable_06"
-  sha256 arm:          "86201bc9a0b540c252e44ca31fdda1d70c6893c6b153314eb659641822e17f5d",
-         intel:        "e78d89e85eec14dd355d5946f646438587ea166f7589b42c7d05cf29949dcba4",
-         arm64_linux:  "130db3a9d75a1fe9aff14d51a15e14e08cd76b48684fdfd182996ff459df0b6f",
-         x86_64_linux: "0e27c718e44c2f75ec24ef140521f5e046a5139f3493a30d62b82e6a7f9a9817"
+  version "0.2026.12.09.08.19.stable_01"
+  sha256 arm:          "fc72e36fe5118699139be45f42fc9bc94f0e59e2f39b871568a0ecf6a665e1ed",
+         intel:        "f715c9f31d0bd98902dab159f66cbd79dbb663b05fd256234f45744a7e68ed48",
+         arm64_linux:  "756085f6d9666f04b387a2311a66aa4dc930b2bbdb83690b068c6064b65da730",
+         x86_64_linux: "affc7cd56018dbf94641b337ffc3c6a175a48fb6750a42fc473ff29e089cd73f"
 
   on_macos do
     depends_on macos: :sonoma
