@@ -1,9 +1,9 @@
 cask "oz" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2026.11.18.08.17.stable_06"
-  sha256 arm:   "000f5b5798b5b7b22b052f814e3193bb4f00c0f5d2bcb61f51e3998f01b418f0",
-         intel: "605a53dd8c0e63713d4cbc2480319b46f427af0e3bb74bcf4835addc38439f7f"
+  version "0.2026.12.16.08.18.stable_02"
+  sha256 arm:   "592f98fde4f2a59b3e3e22fe205c1df0afd0876401641cf77cc44a7e1d140274",
+         intel: "7af636103a34e0bf3d9e37175652e85b59c684a9800f23bfcc1860176268752a"
 
   url "https://app.warp.dev/download/cli?os=macos&package=tar&arch=#{arch}&version=v#{version}"
   name "Oz"
